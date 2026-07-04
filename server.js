@@ -11,7 +11,7 @@ app.use(express.json());
 app.use(express.static("public"));
 
 const client = new OpenAI({
-    apiKey: process.env.OPENROUTER_API_KEY,
+    apiKey:  process.env.OPENROUTER_API_KEY,
     baseURL: "https://openrouter.ai/api/v1"
 });
 
@@ -50,7 +50,7 @@ app.post("/chat", async (req, res) => {
 
 });
 
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);
