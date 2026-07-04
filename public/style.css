@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* Main Chat Container */
+.container{
+    width:900px;
+    height:700px;
+    background:#1e293b;
+    border-radius:20px;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* Heading */
+h1{
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:30px;
+    border-bottom:1px solid #334155;
+}
+
+/* Chat Area */
+#chat-box{
+    flex:1;
+    overflow-y:auto;
+    padding:20px;
+    background:#1e293b;
+}
+
+/* Scrollbar */
+#chat-box::-webkit-scrollbar{
+    width:8px;
+}
+
+#chat-box::-webkit-scrollbar-thumb{
+    background:#475569;
+    border-radius:10px;
+}
+
+/* Messages */
+.message{
+    max-width:70%;
+    padding:15px 20px;
+    margin:15px 0;
+    border-radius:15px;
+    font-size:17px;
+    line-height:1.5;
+    word-wrap:break-word;
+}
+
+.user{
+    background:#2563eb;
+    color:white;
+    margin-left:auto;
+}
+
+.bot{
+    background:#334155;
+    color:white;
+    margin-right:auto;
+}
+
+/* Input Section */
+.input-area{
+    display:flex;
+    gap:15px;
+    padding:20px;
+    background:#0f172a;
+}
+
+/* Input Box */
+#user-input{
+    flex:1;
+    padding:16px;
+    font-size:18px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+}
+
+/* Send Button */
+#send-btn{
+    width:140px;
+    border:none;
+    border-radius:12px;
+    background:#10b981;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#send-btn:hover{
+    background:#059669;
+}
+
+/* Responsive Design */
+@media(max-width:950px){
+
+.container{
+    width:95%;
+    height:90vh;
+}
+
+}
+
+@media(max-width:600px){
+
+.message{
+    max-width:90%;
+}
+
+#send-btn{
+    width:100px;
+    font-size:16px;
+}
+
+#user-input{
+    font-size:16px;
+}
+
+}
